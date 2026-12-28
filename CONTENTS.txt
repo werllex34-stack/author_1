@@ -1,0 +1,28 @@
+AETHERIUM: LOST DEPTHS - CONTENT REGISTER
+
+ORE / BLOCKS
+Aether Ore, Deep Aether Ore, Sunstone Ore, Umbral Ore, Azurite Ore
+Aether Block, Sunstone Block, Umbral Block, Azurite Block, Ancient Relic Block
+
+MATERIALS / RELICS / CONSUMABLES
+Raw Aether, Aether Ingot, Aether Shard, Sunstone, Umbral Crystal, Azurite Gem,
+Raw Azurite, Raw Umbral, Ancient Dust, Void Essence, Star Metal Ingot, Lumen Powder,
+Aether Fiber, Aether Cloth, Crystal Core, Resonance Fragment, Ancient Coin, Relic Piece,
+Void Thread, Glow Moss, Glow Moss Ball, Cave Blossom, Ember Petal, Frost Petal,
+Echo Shard, Echo Compass, Depth Compass, Sealed Relic, Broken Relic, Runic Plate,
+Runic Key, Starlight Dust, Compressed Aether, Aether Catalyst, Charged Crystal,
+Unstable Crystal, Living Root, Shadow Scale, Wyrm Fang, Stalker Claw, Gloom Hide,
+Lumen Fruit, Cave Berry, Ember Berry, Crystal Apple, Dried Glow Moss, Aether Stew,
+Void Bottle, Molten Sap Vial, Liquid Aether Vial, Liquid Shadow Vial, Healing Tonic,
+Haste Tonic, Night Vision Tonic, Warding Charm, Miners Charm, Echo Bell, Ancient Horn,
+Teleport Shard, Recall Stone, Soul Lantern Core, Rift Needle.
+
+WEAPONS / TOOLS
+Aether Sword, Pickaxe, Axe, Shovel, Hoe; Sunstone Sword, Pickaxe, Axe, Shovel, Hoe;
+Umbral Scythe, Azurite Dagger, Star Metal Hammer, Echo Bow, Rift Blade.
+
+ARMOR
+Aether, Sunstone, Umbral and Star Metal helmet, chestplate, leggings and boots.
+
+MOBS
+Depth Stalker, Crystal Warden, Aether Mite, Void Wyrm.
